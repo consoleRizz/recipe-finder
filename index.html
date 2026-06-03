@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Recipe Finder</title>
+  </head>
+  <body>
+    <div class="recipe-finder-container">
+      <h1>Recipe Finder</h1>
+      <form class="search-box" id="search-form">
+        <input
+          type="text"
+          name=""
+          id="search-input"
+          placeholder=" Search by name (eg. 'carrot')"
+        />
+        <button type="submit" class="Search-button">Search</button>
+      </form>
+      <div class="random-button-container">
+        <button class="random-button">Get random recipe</button>
+      </div>
+      <div class="message" id="message-area">
+        Seach for a recipe or get a random one!
+      </div>
+      <div class="result-grid" id="result-grid">
+        <!-- <div class="recipe-item">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4BwZtEFY8isN1mIiLa2OSf6vGrpqVG1adbuQs82Z_MbYS2MGjPBLXb_GcehC4_Bg1H1lVpBFI1k9AP3EMvuBiDVx4y2TjrQAhY-Ev2DheDg&s=10"
+            alt="Carrot Cake"
+          />
+       
+      </div> -->
+      </div>
+    </div>
+    <div class="modal-container hidden" id="recipe-modal">
+      <div class="modal-content">
+        <button id="modal-close-btn" class="modal-close-btn">+</button>
+        <div id="recipe-details-content">
+          <!-- Details will be loaded here -->
+          <!-- <h2>Carrot Cake</h2>
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4BwZtEFY8isN1mIiLa2OSf6vGrpqVG1adbuQs82Z_MbYS2MGjPBLXb_GcehC4_Bg1H1lVpBFI1k9AP3EMvuBiDVx4y2TjrQAhY-Ev2DheDg&s=10"
+            alt="Carrot Cake"
+          />
+          <h3>Category: Dessert</h3>
+          <h3>Category: Dessert</h3>
+          <h3>Category: Dessert</h3>
+
+          <ul>
+            <li>450ml Vegetable Oil</li>
+            <li>400g Plain Flour</li>
+          </ul>
+
+          <h3>Instructions</h3>
+          <p>
+            To make a delicious carrot cake, first preheat your oven to 350°F
+            (180°C) and grease your baking pan with oil or butter, then line it
+            with parchment paper. Wash, peel, and finely grate about 300-350g of
+            fresh carrots and set them aside. In a large bowl, mix the dry
+            ingredients by whisking together 2 cups of all-purpose flour, 2
+            teaspoons of baking powder, 1 teaspoon of baking soda, 2 teaspoons
+            of ground cinnamon, and half a teaspoon of salt. In another large
+            bowl, beat 4 large eggs with 1 cup of brown sugar, half a cup of
+            white sugar, 1 cup of vegetable oil, and 2 teaspoons of vanilla
+            extract until the mixture is smooth. Pour the wet ingredients into
+            the dry ingredients and stir gently until they are just combined.
+            Fold in the grated carrots and, if you like, add half a cup of
+            chopped walnuts or raisins. Pour the batter into the prepared pan
+            and bake for 35 to 45 minutes or until a toothpick inserted in the
+            centre comes out clean. Allow the cake to cool in the pan for about
+            20 minutes, then remove it and let it cool completely on a wire rack
+            for at least one hour. While the cake is cooling, prepare the cream
+            cheese frosting. In a bowl, beat together 225g of softened cream
+            cheese and half a cup of softened butter until smooth. Add 1
+            teaspoon of vanilla extract and a pinch of salt, then gradually mix
+            in 3 to 4 cups of powdered sugar until the frosting becomes creamy
+            and easy to spread. Once the cake is completely cool, spread the
+            frosting evenly over the top of the cake. You can decorate it with a
+            little grated carrot or chopped nuts if you wish. Slice the cake and
+            serve. Store any leftovers in the refrigerator because of the cream
+            cheese frosting.
+          </p>
+
+          <h3>Video Recipe</h3>
+          <div class="video-wrapper">
+            <a href="###" target="_blank">Watch On Youtube </a>
+          </div>
+          <div class="source-wrapper">
+            <a href="###" target="_blank">View Original</a>
+          </div> -->
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
